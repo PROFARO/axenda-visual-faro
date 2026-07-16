@@ -1,0 +1,24 @@
+AXENDA VISUAL FARO v1.3
+
+ABRIR EN ABALINUX / LINUX
+1. Extrae o ZIP.
+2. Fai dobre clic en iniciar_faro.sh.
+3. Se o sistema pregunta, escolle "Executar".
+
+Tamén podes abrir index.html directamente, pero o lanzador local ofrece mellor compatibilidade.
+
+MODO MINI EN KDE
+1. Inicia unha sesión e preme "Modo mini".
+2. Na barra superior da ventá mini: clic dereito.
+3. Máis accións > Manter por enriba.
+4. Coloca a ventá nun lateral da PDI.
+
+GARDAR E LEVAR AO CENTRO
+- As sesións gárdanse automaticamente no navegador.
+- Preme Exportar para crear un ficheiro .faro.
+- Lévao nun pendrive ou Drive.
+- No centro, preme Importar.
+
+NOTA ARASAAC
+Os pictogramas cárganse desde ARASAAC cando hai conexión.
+Pictogramas: Sergio Palao. ARASAAC, Goberno de Aragón. Licenza CC BY-NC-SA.
